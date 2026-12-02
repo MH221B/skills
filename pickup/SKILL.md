@@ -28,6 +28,7 @@ Pull in everything the doc references:
 - Read each file it cites: specs, plans, ADRs, docs. Skip any path that no longer exists.
 - Check live git state: `git branch --show-current`, `git log --oneline -5`, `git status --short`, `git stash list`.
 - Verify claims about done work actually hold: a commit exists, a file changed as described. Flag anything that doesn't.
+- Finally, rename the current session to a short, descriptive title based on the handoff's topic. If session renaming is unavailable, continue without blocking the resume brief.
 
 ## 4. Resume brief
 

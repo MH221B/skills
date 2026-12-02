@@ -146,6 +146,8 @@ Then dispatch `plan-document-reviewer-prompt.md` to a general-purpose subagent, 
 
 Do NOT commit plan documents. Plans are written for review and execution, but the agent does not commit them unless explicitly requested.
 
+The plan and its spec are temporary working documents. After the feature is implemented and verified, delete the plan and spec created for it unless the user asks to keep them. Keep them while work is incomplete or paused.
+
 ## Execution handoff
 
 After the plan review, ask the user to verify before proceeding:

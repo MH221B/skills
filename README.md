@@ -8,6 +8,8 @@ Most come from Matt Pocock's skill set, some from obra's Superpowers. The collec
 
 Each skill lives in its own folder with a `SKILL.md` file. Here the folder is registered as opencode's global skill source, but the layout is the standard Agent Skills one, so the same folders work anywhere. An individual skill loads when its description matches what you're doing, and you can also invoke one by name.
 
+For codebase work, inspect the relevant code and observable behavior, `AGENTS.md`, and `README.md`. Code and behavior establish what exists; docs can describe intent but may be stale. Flag discrepancies and clarify intended behavior before changing it when needed. Domain docs are optional.
+
 ### Planning and design
 - **brainstorming**: Explore requirements and design before implementing
 - **writing-plans**: Write step-by-step implementation plans for multi-step tasks
@@ -32,17 +34,18 @@ Each skill lives in its own folder with a `SKILL.md` file. Here the folder is re
 - **untangle-codebase**: Refactor the whole codebase in one pass so related pieces live together. User-invoked only
 - **domain-modeling**: Build and sharpen the project's domain model (CONTEXT.md and ADRs)
 - **code-review**: Review changes since a fixed point along Standards and design axes
-- **write-a-skill**: Create new agent skills with proper structure
+- **writing-for-agents**: Write and edit skills and other agent-facing documents
 
 ### Minimalism and code review
 - **ponytail**: Make the agent write the smallest thing that works. It questions whether code needs to exist, reaches for the standard library before a custom abstraction, and cuts needless structure. Levels: lite, full (default), ultra
-- **ponytail-review**: Review a diff for over-engineering and list what to delete
-- **ponytail-audit**: The same review across the whole repo instead of a diff
-- **ponytail-debt**: Gather `ponytail:` shortcuts you deferred into one ledger so they get tracked, not forgotten
+- **ponytail-review**: Review changes for correctness, safety, scale, tests, speed, and simplicity. Also review specs and plans for unnecessary complexity
+- **ponytail-audit**: Audit a repo or selected area for correctness, safety, scale, tests, speed, and simplicity
+- **ponytail-debt**: Gather deferred `shortcut:` comments and older `ponytail:` comments into a debt ledger
 
 ### Handoff and sessions
 - **handoff**: Compact the current conversation into a handoff document for another agent
 - **pickup**: Resume work in a new session from the newest handoff document
+- **retro**: Review a session for improvements to the agent environment and workflow
 - **sweep**: Clean agent-session artifacts out of the OS temp dirs
 
 ### Utilities

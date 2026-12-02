@@ -7,7 +7,7 @@ description: Diagnosis loop for hard bugs and performance regressions. Use when 
 
 A discipline for hard bugs. Skip phases only when explicitly justified.
 
-When exploring the codebase, read `CONTEXT.md` (if it exists) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching.
+When exploring, inspect the relevant code and observable behavior first, along with `AGENTS.md` and `README.md` if present. `CONTEXT.md`, `GLOSSARY.md`, and relevant ADRs are optional context. If documentation conflicts with the code, flag the discrepancy; clarify intended behavior before changing it when needed.
 
 ## Redact
 
@@ -68,6 +68,8 @@ If you catch yourself reading code to build a theory before this command exists,
 ## Phase 2: Reproduce + minimise
 
 Run the loop. Watch it go red as the bug appears.
+
+If you forced the red by mutating code or a fixture, diff it against a pristine copy to confirm the mutation landed before trusting the failure.
 
 Confirm:
 

@@ -1,12 +1,12 @@
 ---
 name: setup-domain-docs
-description: Sets up the domain-docs convention (CONTEXT.md / docs/adr/ layout and consumer rules) so skills like improve-codebase-architecture, diagnosing-bugs, and tdd know how to read the repo's domain language and architectural decisions. Writes an `## Agent skills` block in AGENTS.md/CLAUDE.md and `docs/agents/domain.md`. Run before first use of those skills, or if they appear to be missing context about domain docs.
+description: Optionally set up a domain-docs convention and consumer rules for a project when the user wants one. Writes an `## Agent skills` block in AGENTS.md/CLAUDE.md and `docs/agents/domain.md` after confirmation.
 disable-model-invocation: true
 ---
 
 # Setup Domain Docs
 
-Scaffold the per-repo domain-docs configuration that the engineering skills assume. The skills `improve-codebase-architecture`, `diagnosing-bugs`, and `tdd` read `CONTEXT.md` for the project's domain language and `docs/adr/` for past architectural decisions.
+When requested, scaffold a per-repo domain-docs configuration. Engineering skills do not require this setup or domain docs: code and observable behavior are the source of truth for what exists, while `AGENTS.md`, `README.md`, existing domain docs, and ADRs provide instructions or context.
 
 This is a prompt-driven skill, not a deterministic script. Explore, present what you found, confirm with the user, then write.
 
@@ -16,7 +16,7 @@ This is a prompt-driven skill, not a deterministic script. Explore, present what
 
 Look at the current repo to understand its starting state. Read whatever exists; don't assume:
 
-- `CONTEXT.md` and `CONTEXT-MAP.md` at the repo root
+- `CONTEXT.md`, `GLOSSARY.md`, and their maps at the repo root, if present
 - `docs/adr/` and any `src/*/docs/adr/` directories (multi-context repos)
 - `AGENTS.md` and `CLAUDE.md` at the repo root: does either exist? Is there already an `## Agent skills` section in either?
 - `docs/agents/`: does this skill's prior output already exist?
@@ -25,7 +25,7 @@ Look at the current repo to understand its starting state. Read whatever exists;
 
 Summarise what's present and what's missing. Then confirm the domain-docs layout.
 
-> Explainer: Some skills (`improve-codebase-architecture`, `diagnosing-bugs`, `tdd`) read a `CONTEXT.md` file to learn the project's domain language, and `docs/adr/` for past architectural decisions. They need to know whether the repo has one global context or multiple (e.g. a monorepo with separate frontend/backend contexts) so they look in the right place.
+> Explainer: Domain docs can record a project's language and decisions, but are optional. Skills should inspect the code and observable behavior, use `AGENTS.md` for instructions and `README.md` for orientation, and flag disagreements between docs and code.
 
 Confirm the layout:
 

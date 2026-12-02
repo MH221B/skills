@@ -44,7 +44,7 @@ RIGHT (vertical):
 
 ### 1. Planning
 
-When exploring the codebase, use the project's domain glossary so that test names and interface vocabulary match the project's language, and respect ADRs in the area you're touching.
+When exploring, inspect the relevant code and observable behavior, `AGENTS.md`, and `README.md`. Match test and interface names to the code's vocabulary. An existing `CONTEXT.md` or `GLOSSARY.md` and relevant ADRs are optional context. Flag documentation that conflicts with the code and clarify intended behavior when needed.
 
 Before writing any code:
 

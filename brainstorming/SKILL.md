@@ -107,6 +107,7 @@ digraph brainstorming {
   - (User preferences for spec location override this default)
 - Run the spec's prose through the `unslop` skill if available
 - Do NOT commit the spec document
+- The spec is a temporary working document. After the feature is implemented and verified, delete the spec created for it unless the user asks to keep it.
 
 **Spec Self-Review:**
 After writing the spec document, look at it with fresh eyes:
@@ -142,4 +143,3 @@ Wait for the user's response. If they request changes, make them and re-run the 
 - **Explore alternatives.** Always propose 2-3 approaches before settling
 - **Incremental validation.** Present design, get approval before moving on
 - **Be flexible.** Go back and clarify when something doesn't make sense
-
