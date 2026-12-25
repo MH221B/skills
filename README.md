@@ -48,6 +48,9 @@ For codebase work, inspect the relevant code and observable behavior, `AGENTS.md
 - **retro**: Review a session for improvements to the agent environment and workflow
 - **sweep**: Clean agent-session artifacts out of the OS temp dirs
 
+### Teaching
+- **socratic-tutor**: Structured Socratic tutoring to mastery: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Not for one-off explanations
+
 ### Utilities
 - **find-skills**: Discover and install available skills
 - **caveman**: Ultra-compressed communication mode (roughly 75% fewer tokens)
@@ -74,6 +77,7 @@ In between and around it: `ponytail-review` again on the implementation diff, `d
 - **Matt Pocock**: core skills framework and methodology
 - **obra**: the Superpowers set, adapted for this workflow
 - **Dietrich Gebert**: the ponytail family (lazy-code mode, review, audit, debt), MIT licensed. Source: https://github.com/DietrichGebert/ponytail
+- **Jane Street**: the socratic-tutor skill, MIT licensed. Source: https://github.com/janestreet/agent_skills
 
 ## Usage
 
